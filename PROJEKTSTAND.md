@@ -110,3 +110,16 @@ Die Nutzerin hat Version 2026.11.04.4 auf Handy und Tablet geprüft und die Dars
 Auf Wunsch wurde separat `Lesedetektive_Bildschirmvorschau.html` erstellt: neun typische Darstellungsflächen (Handy 360×800, 390×844, 412×915; Tablet 768×1024, 820×1180, 1024×1366; Laptop/Monitor 1366×768, 1440×900, 1920×1080), Hoch-/Querformat und direkte Gegenüberstellung. Profilwahl, Spielauswahl, drei Rundeneinstellungen, drei Aufgabenarten, Bildsuche und beide Ergebnisansichten sind direkt erreichbar und bedienbar. Der Rahmen erhält echte ausgewählte CSS-Abmessungen und wird nur für die Anzeige skaliert. Beim Drehen bleibt die laufende Aufgabe erhalten. Originalgröße und Auswahl-Schriftgrößen 100/150/200 Prozent sind einstellbar.
 
 Die Vorschau verwendet den Programmstand 2026.11.04.4 mit isoliertem Beispielspeicher. Bilder sind eingebettet; optionale Eingangsfilme werden weiterhin online geladen. Die veröffentlichten Spielstände werden nicht berührt. Geprüft als lokal geöffnete Datei: alle Ansichten, beide Rahmenformate, Vergleichsmodus, Frame-Innenbreite und Erhalt der Aufgabe beim Drehen sowie schmale Vorschauoberfläche. Keine JavaScript-Fehler. Die Vorschau bildet Layouts im verwendeten Browser ab, keine gerätespezifischen Browserleisten oder vollständige Safari-Emulation.
+
+
+# Lesedetektive – Spielakte und Master-Nachtrag, 15.11.2026
+
+Bestätigter Auftrag: Unterbrechungen dürfen nicht zur Spielzeit zählen (gemeldeter Durchgang: 9750 Minuten).
+
+Stand: Version 2026.11.15.1. Die Änderung betrifft alle drei Teilspiele und beide Zeitmodi. Beim Wechsel in die Ergebnisübersicht oder Variantenwahl, zur Hauptauswahl, in eine andere App beziehungsweise einen anderen Tab sowie beim Schließen wird die Zeit angehalten. Fortsetzen verwendet nur die gespeicherte Spielzeit; die seit dem Speichern vergangene Kalenderzeit wird nicht addiert. Die 1-Minuten-Runde endet nach 60 Sekunden aktiver Spielzeit. Technische Ladepausen bleiben unabhängig von einer Unterbrechung wirksam.
+
+Gespeicherte Ergebnisse bleiben erhalten. Bereits falsch gemessene Zeiten lassen sich nachträglich nicht zuverlässig rekonstruieren und wurden nicht verändert. Eine Pause bei unverändert sichtbarem Spiel ohne Appwechsel wird nicht automatisch erkannt.
+
+Prüfung: JavaScript-Syntax geprüft; Zeitkern für alle drei Modi mit 9750 Minuten Pause, überlagerten Pausengründen, Beenden während einer Pause und Ablauf nach 60 aktiven Sekunden geprüft. Browsertest für alle drei Teilspiele und beide Zeitmodi ergänzt; hier nicht ausführbar, da Chromium beim Start an einer Umgebungseinschränkung scheitert. Keine Gestaltung oder Animation verändert. Kein Test auf physischen Geräten.
+
+Masterübersicht: Lesedetektive – Korrektur der Pausenzeit implementiert; Zeitkern geprüft, vollständiger Browser-/Gerätetest offen. Vorheriger technischer Stand: GitHub main 8b03df69c464a797c68b4984bdac5bea9804f2e3, Appversion 2026.11.08.6. Aktueller Repository-Projektstand wurde berücksichtigt; die ältere Spielakte vom 04.11. war als ZIP nicht textuell lesbar. Dieser Nachtrag ergänzt die Akte, ohne vorhandene Dateien zu ersetzen.
